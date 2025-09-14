@@ -1,0 +1,107 @@
+@font-face {
+ font-family: 'Source Sans Pro';
+ src: url('../../fonts/SourceSansPro-SemiboldIt.html') format('woff2'),
+ url('../../fonts/SourceSansPro-SemiboldIt-2.html') format('woff');
+ font-weight: 600;
+ font-style: italic;
+ font-display: swap;
+}
+
+@font-face {
+ font-family: 'Source Sans Pro';
+ src: url('../../fonts/SourceSansPro-Semibold.html') format('woff2'),
+ url('../../fonts/SourceSansPro-Semibold-2.html') format('woff');
+ font-weight: 600;
+ font-style: normal;
+ font-display: swap;
+}
+
+@font-face {
+ font-family: 'Source Sans Pro';
+ src: url('../../fonts/SourceSansPro-Black.html') format('woff2'),
+ url('../../fonts/SourceSansPro-Black-2.html') format('woff');
+ font-weight: 900;
+ font-style: normal;
+ font-display: swap;
+}
+
+@font-face {
+ font-family: 'Source Sans Pro';
+ src: url('../../fonts/SourceSansPro-BlackIt.html') format('woff2'),
+ url('../../fonts/SourceSansPro-BlackIt-2.html') format('woff');
+ font-weight: 900;
+ font-style: italic;
+ font-display: swap;
+}
+
+@font-face {
+ font-family: 'Source Sans Pro';
+ src: url('../../fonts/SourceSansPro-Bold.html') format('woff2'),
+ url('../../fonts/SourceSansPro-Bold-2.html') format('woff');
+ font-weight: bold;
+ font-style: normal;
+ font-display: swap;
+}
+
+@font-face {
+ font-family: 'Source Sans Pro';
+ src: url('../../fonts/SourceSansPro-Regular.html') format('woff2'),
+ url('../../fonts/SourceSansPro-Regular-2.html') format('woff');
+ font-weight: normal;
+ font-style: normal;
+ font-display: swap;
+}
+
+@font-face {
+ font-family: 'Source Sans Pro';
+ src: url('../../fonts/SourceSansPro-Light.html') format('woff2'),
+ url('../../fonts/SourceSansPro-Light-2.html') format('woff');
+ font-weight: 300;
+ font-style: normal;
+ font-display: swap;
+}
+
+@font-face {
+ font-family: 'Source Sans Pro';
+ src: url('../../fonts/SourceSansPro-LightIt.html') format('woff2'),
+ url('../../fonts/SourceSansPro-LightIt-2.html') format('woff');
+ font-weight: 300;
+ font-style: italic;
+ font-display: swap;
+}
+
+@font-face {
+ font-family: 'Source Sans Pro';
+ src: url('../../fonts/SourceSansPro-ExtraLight.html') format('woff2'),
+ url('../../fonts/SourceSansPro-ExtraLight-2.html') format('woff');
+ font-weight: 200;
+ font-style: normal;
+ font-display: swap;
+}
+
+@font-face {
+ font-family: 'Source Sans Pro';
+ src: url('../../fonts/SourceSansPro-BoldIt.html') format('woff2'),
+ url('../../fonts/SourceSansPro-BoldIt-2.html') format('woff');
+ font-weight: bold;
+ font-style: italic;
+ font-display: swap;
+}
+
+@font-face {
+ font-family: 'Source Sans Pro';
+ src: url('../../fonts/SourceSansPro-It.html') format('woff2'),
+ url('../../fonts/SourceSansPro-It-2.html') format('woff');
+ font-weight: normal;
+ font-style: italic;
+ font-display: swap;
+}
+
+@font-face {
+ font-family: 'Source Sans Pro';
+ src: url('../../fonts/SourceSansPro-ExtraLightIt.html') format('woff2'),
+ url('../../fonts/SourceSansPro-ExtraLightIt-2.html') format('woff');
+ font-weight: 200;
+ font-style: italic;
+ font-display: swap;
+}
